@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🐾 Mundo Gatitos</title>
+  <link rel="stylesheet" href="gatitos.css" />
+</head>
+<body>
+
+  <header class="gatitos-header">
+    <div class="container">
+      <h1 class="logo-gatitos">🐾 Mundo Gatitos</h1>
+
+      <!-- BOTÓN HAMBURGUESA -->
+      <button class="menu-toggle-gatitos" id="menu-btn">
+        <svg viewBox="0 0 100 80">
+          <rect width="100" height="15"></rect>
+          <rect y="30" width="100" height="15"></rect>
+          <rect y="60" width="100" height="15"></rect>
+        </svg>
+      </button>
+
+      <!-- MENÚ -->
+      <nav class="nav-gatitos" id="nav">
+        <a class="nav-item-gato" href="#hero">🐱 Inicio</a>
+        <a class="nav-item-gato" href="#galeria">📸 Galería</a>
+        <a class="nav-item-gato" href="#nosotros">😺 Nosotros</a>
+        <a class="nav-item-gato" href="#caracteristicas">✨ Características</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-gatitos">
+    <h2>Bienvenido al rincón más adorable del internet</h2>
+    <p>Donde los gatitos son los verdaderos protagonistas 🐱✨</p>
+    <button class="btn-gatitos">Ver Gatitos</button>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="galeria-gatitos container" id="galeria">
+    <h3>Galería de Gatitos</h3>
+
+    <div class="carousel-container-gatos">
+      <button class="btn-control left">◀</button>
+      <div class="carousel-wrapper-gatos">
+        <div class="carousel-gatos" id="carrusel">
+          <img src="gatito1.jpg" alt="imagen 1">
+          <img src="gatito2.jpg" alt="imagen 2">
+          <img src="gatito3.jpg" alt="imagen 3">
+          <img src="gatito4.jpg" alt="imagen 4">
+          <img src="gatito5.jpg" alt="imagen 5">
+          <img src="gatito6.jpg" alt="imagen 6">
+        </div>
+      </div>
+      <button class="btn-control right">▶</button>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="nosotros-gatos container">
+    <h3>Sobre Nosotros</h3>
+    <p>
+      En <strong>Mundo Gatitos</strong> creemos que cada gato merece ser amado y
+      admirado. Este espacio está dedicado a compartir ternura felina, fotos,
+      historias y momentos que derriten el corazón.
+    </p>
+  </section>
+
+  <!-- CARACTERÍSTICAS -->
+  <section id="caracteristicas" class="caracteristicas-gatos container">
+    <h3>Características del Sitio 🐾</h3>
+
+    <ul class="lista-caracteristicas-gatos">
+      <li>📸 Galería deslizante de gatitos</li>
+      <li>😺 Diseño adorable y tierno</li>
+      <li>✨ Animaciones suaves estilo felino</li>
+      <li>🐾 Secciones claras y fáciles de navegar</li>
+      <li>📂 Espacios listos para reemplazar con tus imágenes</li>
+    </ul>
+  </section>
+
+  <script src="gatitos.js"></script>
+
+  <!-- JS PARA EL MENÚ -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const nav = document.getElementById('nav');
+
+    menuBtn.addEventListener('click', () => {
+      nav.classList.toggle('open-gato');
+    });
+  </script>
+
+</body>
+</html>
